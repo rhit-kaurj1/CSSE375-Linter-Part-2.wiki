@@ -1,9 +1,9 @@
 # Planned Features
-## Creating GUI – tests all linters at the same time and selects files 
+## Linter Dashboard Setup
 ## Exporting output to files 
 ## Unused Variable linter 
-## Updating GUI – select which linters to test 
-## Updating GUI – allow selecting folder and files 
+## Linter Selection Panel
+## File and Folder Selector
 ## TODO comment linter
 ## Long Method linter 
 ## Deep Nesting linter 
