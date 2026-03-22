@@ -1,23 +1,23 @@
 # Overview
-The user can examine linting results, problems, and warnings in one convenient location with the Linter Dashboard Setup. By organizing and making linting feedback accessible, this feature enhances usability.
+The Linter Dashboard, which gives users a centralized interface to examine linting results, including faults and warnings, is the main emphasis of this milestone.
 
 # Milestone 2
 ## Analysis
-- Determine what linting information should be shown to the user
-- Identify dashboard requirements, including layout, displayed fields, and update behavior
-- Review how linting results will be passed into the dashboard
+- Identify required linting outputs (errors, warnings, file references)
+- Determine how data will flow from the linter into the dashboard
+- Define user expectations for readability and organization
 
 ## Design
-- Create the dashboard layout
-- Define sections for warnings, errors, file names, and issue descriptions
-- Plan how the dashboard will refresh when new linting data is available
+- Create dashboard layout and structure
+- Define sections for different message types
+- Plan update behavior when new linting results are generated
 
 ## Implementation
-- Build the initial dashboard UI
-- Connect the dashboard to the current linting output source
-- Display basic linting results in a readable format
+- Develop the dashboard interface
+- Connect linting output to the dashboard
+- Display results in a structured and readable format
 
 ## Testing
-- Verify that the dashboard loads correctly
-- Verify that linting results appear in the correct sections
-- Test dashboard behavior with multiple files and multiple linting messages
+- Verify correct display of linting results
+- Test with multiple files and varying output sizes
+- Ensure stability and correct data handling
