@@ -1,7 +1,7 @@
-# Overview
+# Milestone 2
+## Overview
 The Linter Dashboard, which gives users a centralized interface to examine linting results, including faults and warnings, is the main emphasis of this milestone.
 
-# Milestone 2
 ## Analysis
 - Identify required linting outputs (errors, warnings, file references)
 - Determine how data will flow from the linter into the dashboard
