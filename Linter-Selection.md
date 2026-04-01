@@ -66,3 +66,14 @@ Then I checked that the results show the expected issues
 - I tested Select All and Deselect All buttons
 - I checked that clicking Run with no linters shows a warning
 - I checked that when I select specific linters, only those run and the results update correctly
+
+## Updated Requirement
+The system shall allow the user to choose which linters to run before starting analysis.
+
+## Updated Design Impact
+This feature mainly changes the GUI layer and lightly affects the run flow. The GUI now displays available linters as checkboxes and passes only the selected linters into the run process. The backend linter creation logic stays mostly the same.
+
+## Main Components Changed
+- SimpleLinterGUI or main GUI class: displays checkboxes and buttons
+- selection model/helper class: tracks which linters are selected
+- runner integration: runs only selected linters
