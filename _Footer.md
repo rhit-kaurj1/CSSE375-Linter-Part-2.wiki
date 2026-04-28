@@ -3,5 +3,5 @@
 ## Exporting output to files - Jasmeen M3
 ## Unused Variable linter - Remi M4
 ## Linter Selection - Jasmeen M2
-## TODO comment linter - Jasmeen M4
+## Click Error -> Go to Code Line - - Jasmeen M4
 ## Double-Click File Preview - Remi M3
