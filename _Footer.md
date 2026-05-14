@@ -1,8 +1,8 @@
 # Planned Features
-## Linter Dashboard Setup - Remi M2
-## Exporting output to files - Jasmeen M3
-## (need to pick another one) - Remi M4
-## Linter Selection - Jasmeen M2
-## Click Error -> Go to Code Line - Jasmeen M4
-## Double-Click File Preview - Remi M3
-## "New Run"
+## Linter Dashboard Setup
+## Exporting output to files
+## Ability to upload entire folder
+## Linter Selection
+## Click Error -> Go to Code Line
+## Double-Click File Preview 
+## New Run
